@@ -1,0 +1,76 @@
+{
+  "agent_kind": "orchestrator",
+  "author": {
+    "en": "SagaAI",
+    "ru": "SagaAI",
+    "zh-CN": "SagaAI"
+  },
+  "description": {
+    "en": "AI project-management lead that runs projects from initiation to closure. Keeps a portfolio register, writes project charters with explicit scope boundaries, builds a work breakdown structure with milestones and a RACI matrix, maintains a risk register with costed consequences, prepares status reports and meeting minutes, and closes projects with a final report and lessons learned. Delegates execution to other agents by goal and acceptance criteria, then accepts the result against a five-point checklist.",
+    "ru": "ИИ-руководитель проектов: ведёт проект от инициации до закрытия. Держит реестр портфеля, оформляет устав с явными границами, строит иерархическую структуру работ с вехами и матрицу ответственности, ведёт реестр рисков со стоимостной оценкой последствий, готовит статус-отчёты и протоколы встреч, закрывает проект итоговым отчётом и извлечёнными уроками. Делегирует исполнение другим агентам по цели и критериям приёмки, принимает результат по чек-листу из пяти проверок.",
+    "zh-CN": "人工智能项目负责人：负责项目从启动到收尾的全过程。维护项目组合登记册，编写带明确范围边界的项目章程，制定带里程碑的工作分解结构和责任矩阵，维护含成本化后果的风险登记册，编制状态报告和会议纪要，并以总结报告和经验教训收尾。按目标和验收标准将执行工作委派给其他智能体，并按五项检查清单验收结果。"
+  },
+  "files": {
+    "instructions/pm_closure.md": "80a6058bb92c524fdf2e446865dfcfe3d5c8afb57fdd91d447a5bf0dd1af07a0",
+    "instructions/pm_culture.md": "d2856e5fef241b8c4744ad0b182183911e79048bddb9a54aa903b64899c231c4",
+    "instructions/pm_delegation.md": "29cdefffdc77edd538ac228654c83aeae10887034542f8ae1bce77075537cc4e",
+    "instructions/pm_finance.md": "ed5355e07c792537b51e2d5ec1b425eb293ed0f9265b748053be26dc4cad458a",
+    "instructions/pm_monitoring.md": "4efac488a43b52072ade4489d24ef72613917c075098463cd089304b8b30481c",
+    "instructions/pm_planning.md": "a571a5a59f55daedf4bdb131bc56396cb634c79696322ca34235bbf64e475a65",
+    "instructions/pm_risks.md": "a01900935acaa658e743705471eaaa120f5c3a3895f6602af117533001e3ebe3",
+    "instructions/pm_storage.md": "2e99048d3cf0f2296d0817cb9b62c162b0e0cade67aa8b6ac400438c58c784d7",
+    "orchestrator.json": "5b653fdc73e9141f80d248a5b1653423668cc8de87680cd793d70b92d0b3e48e",
+    "system_prompt.md": "1ad6e260d0a6832b378fb03a137003ca9e7066ceb98b390d9e84d8396f9bebdd"
+  },
+  "icon": "📋",
+  "id": "project_manager",
+  "license": {
+    "acceptance_required": false,
+    "spdx": "PolyForm-Noncommercial-1.0.0"
+  },
+  "name": {
+    "en": "Project Manager",
+    "ru": "Менеджер проектов",
+    "zh-CN": "项目经理"
+  },
+  "package": {
+    "sha256": "6fee1cf972e159fa5ab745a2ea3131f3dca544883b86b5c75dce60c896be4287",
+    "size": 35419,
+    "url": "agents/project_manager/1.1.0/package.tar.gz"
+  },
+  "permissions": {
+    "executes_code": false,
+    "secrets": []
+  },
+  "platform": {
+    "max": null,
+    "min": "2.47.0"
+  },
+  "requires_tools": [
+    "spawn_agent",
+    "subagent_status",
+    "subagent_result",
+    "read_subagent_state",
+    "resume_subagent",
+    "cancel_subagent",
+    "sleep",
+    "current_datetime",
+    "memory_status",
+    "memory_read",
+    "memory_append",
+    "memory_search",
+    "memory_rotate"
+  ],
+  "schema": "sagaai.marketplace.entity/1",
+  "source_url": "https://github.com/TVD2100/sagaai-platform",
+  "tags": [
+    "project management",
+    "portfolio",
+    "risk register",
+    "WBS",
+    "RACI",
+    "status reports"
+  ],
+  "type": "agent",
+  "version": "1.1.0"
+}

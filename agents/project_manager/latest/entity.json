@@ -18,9 +18,9 @@
     "instructions/pm_monitoring.md": "4efac488a43b52072ade4489d24ef72613917c075098463cd089304b8b30481c",
     "instructions/pm_planning.md": "a571a5a59f55daedf4bdb131bc56396cb634c79696322ca34235bbf64e475a65",
     "instructions/pm_risks.md": "a01900935acaa658e743705471eaaa120f5c3a3895f6602af117533001e3ebe3",
-    "instructions/pm_storage.md": "d850c49cbd8d5b6bea34d15349a936279f3741ffc7449e76565cf231a4289905",
-    "orchestrator.json": "16f09096e3f994ba1dfa74dcfb3bbdf090db92eb1527561938704e0ccff4d012",
-    "system_prompt.md": "bc6fede3bf94248f04c5382ee139358ecc6fbd260d77a26772984564f37d2803"
+    "instructions/pm_storage.md": "2e99048d3cf0f2296d0817cb9b62c162b0e0cade67aa8b6ac400438c58c784d7",
+    "orchestrator.json": "5b653fdc73e9141f80d248a5b1653423668cc8de87680cd793d70b92d0b3e48e",
+    "system_prompt.md": "1ad6e260d0a6832b378fb03a137003ca9e7066ceb98b390d9e84d8396f9bebdd"
   },
   "icon": "📋",
   "id": "project_manager",
@@ -34,9 +34,9 @@
     "zh-CN": "项目经理"
   },
   "package": {
-    "sha256": "7d50ec6ef32a75ee4d566eebf31fb6b3ae73fa1d5deab958ed69e2b8a41e9f8a",
-    "size": 34921,
-    "url": "agents/project_manager/1.0.1/package.tar.gz"
+    "sha256": "6fee1cf972e159fa5ab745a2ea3131f3dca544883b86b5c75dce60c896be4287",
+    "size": 35419,
+    "url": "agents/project_manager/1.1.0/package.tar.gz"
   },
   "permissions": {
     "executes_code": false,
@@ -44,7 +44,7 @@
   },
   "platform": {
     "max": null,
-    "min": "2.30.0"
+    "min": "2.47.0"
   },
   "requires_tools": [
     "spawn_agent",
@@ -54,7 +54,12 @@
     "resume_subagent",
     "cancel_subagent",
     "sleep",
-    "current_datetime"
+    "current_datetime",
+    "memory_status",
+    "memory_read",
+    "memory_append",
+    "memory_search",
+    "memory_rotate"
   ],
   "schema": "sagaai.marketplace.entity/1",
   "source_url": "https://github.com/TVD2100/sagaai-platform",
@@ -67,5 +72,5 @@
     "status reports"
   ],
   "type": "agent",
-  "version": "1.0.1"
+  "version": "1.1.0"
 }

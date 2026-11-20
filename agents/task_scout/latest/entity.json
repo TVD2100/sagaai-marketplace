@@ -13,8 +13,8 @@
   "files": {
     "functions/agent_memory_reader.py": "def45f3fb4596331b99a0ff4ffaf920be164c09bb2290d91ad0c0090c00e79f4",
     "functions/agent_thread_reader.py": "234c5b5943f9bbea66dc344ba93982e42ceb3e4574b5284e1651ae64caf6b144",
-    "orchestrator.json": "2e790b14f1800595514159b7b332bc489878f4fc00ff3ec80aed9f1d7b16a89c",
-    "system_prompt.md": "2a267544e2036279871da41474543f69fe11efbe6e776deaadb18dbb8823de9c"
+    "orchestrator.json": "6454f8d13d8ace63aaa68ea9796ea63b53ec61c788cd9bcbb149c9b6ea1ce8c4",
+    "system_prompt.md": "ec6e7b6c1749b21c3d8a2bb8d0573c9af0cf5ff503109c4ef461070bb00180e4"
   },
   "icon": "🔎",
   "id": "task_scout",
@@ -28,9 +28,9 @@
     "zh-CN": "Task Scout"
   },
   "package": {
-    "sha256": "d9bf543fcc783f51e5792a044921e982037d33407156e668e810488f07ef7e0d",
-    "size": 12291,
-    "url": "agents/task_scout/1.0.0/package.tar.gz"
+    "sha256": "1d1d383eb58decd9ff33dd184783eb400d0957ddd2830f3f45d8c0dd621fef92",
+    "size": 12579,
+    "url": "agents/task_scout/1.1.0/package.tar.gz"
   },
   "permissions": {
     "executes_code": true,
@@ -38,7 +38,7 @@
   },
   "platform": {
     "max": null,
-    "min": "2.30.0"
+    "min": "2.47.0"
   },
   "requires_tools": [
     "spawn_agent",
@@ -46,7 +46,12 @@
     "subagent_result",
     "read_subagent_state",
     "search_in_threads",
-    "read_thread"
+    "read_thread",
+    "memory_status",
+    "memory_read",
+    "memory_append",
+    "memory_search",
+    "memory_rotate"
   ],
   "schema": "sagaai.marketplace.entity/1",
   "source_url": "https://github.com/TVD2100/sagaai-platform",
@@ -58,5 +63,5 @@
     "proactivity"
   ],
   "type": "agent",
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

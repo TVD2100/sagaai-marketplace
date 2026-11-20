@@ -61,10 +61,10 @@
         "ru": "Менеджер проектов",
         "zh-CN": "项目经理"
       },
-      "path": "agents/project_manager/1.0.1",
+      "path": "agents/project_manager/1.1.0",
       "platform": {
         "max": null,
-        "min": "2.30.0"
+        "min": "2.47.0"
       },
       "tags": [
         "project management",
@@ -75,7 +75,7 @@
         "status reports"
       ],
       "type": "agent",
-      "version": "1.0.1"
+      "version": "1.1.0"
     },
     {
       "agent_kind": "orchestrator",
@@ -100,10 +100,10 @@
         "ru": "Task Scout",
         "zh-CN": "Task Scout"
       },
-      "path": "agents/task_scout/1.0.0",
+      "path": "agents/task_scout/1.1.0",
       "platform": {
         "max": null,
-        "min": "2.30.0"
+        "min": "2.47.0"
       },
       "tags": [
         "task discovery",
@@ -113,7 +113,7 @@
         "proactivity"
       ],
       "type": "agent",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "agent_kind": "orchestrator",
@@ -138,10 +138,10 @@
         "ru": "Universal-Agent",
         "zh-CN": "Universal-Agent"
       },
-      "path": "agents/universal_agent/1.0.0",
+      "path": "agents/universal_agent/1.1.0",
       "platform": {
         "max": null,
-        "min": "2.31.0"
+        "min": "2.47.0"
       },
       "tags": [
         "general purpose",
@@ -150,7 +150,7 @@
         "subagent"
       ],
       "type": "agent",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "agent_kind": "orchestrator",
@@ -175,10 +175,10 @@
         "ru": "YaAgent",
         "zh-CN": "YaAgent"
       },
-      "path": "agents/ya_agent/2.11.1",
+      "path": "agents/ya_agent/2.12.0",
       "platform": {
         "max": null,
-        "min": "2.18.0"
+        "min": "2.47.0"
       },
       "tags": [
         "yandex ai studio",
@@ -188,7 +188,7 @@
         "knowledge base"
       ],
       "type": "agent",
-      "version": "2.11.1"
+      "version": "2.12.0"
     },
     {
       "author": {
@@ -404,5 +404,5 @@
     }
   ],
   "schema": "sagaai.marketplace.index/1",
-  "updated_at": "2026-11-12T08:03:33Z"
+  "updated_at": "2026-11-20T07:30:22Z"
 }

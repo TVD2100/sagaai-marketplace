@@ -1,0 +1,58 @@
+{
+  "agent_kind": "orchestrator",
+  "author": {
+    "en": "SagaAI",
+    "ru": "SagaAI",
+    "zh-CN": "SagaAI"
+  },
+  "description": {
+    "en": "General-purpose executor: helps the user or another agent solve whatever task it is given, taking the role from the brief instead of a fixed specialisation.",
+    "ru": "Универсальный исполнитель: помогает пользователю или другому агенту решить поставленную задачу, принимая роль из брифа, а не из фиксированной специализации.",
+    "zh-CN": "通用执行专员：帮助用户或其他智能体完成任务，角色由任务说明决定，而非固定专业领域。"
+  },
+  "files": {
+    "orchestrator.json": "6e53addcee6b5e1f5216bdb102ac976d6586e9380b35c8980460b4d70b40f966",
+    "system_prompt.md": "44e125091bdef7cee525d5e23f386982dfb93d5ecb709e02d81fd2db597ee6af"
+  },
+  "icon": "🧰",
+  "id": "universal_agent",
+  "license": {
+    "acceptance_required": false,
+    "spdx": "PolyForm-Noncommercial-1.0.0"
+  },
+  "name": {
+    "en": "Universal-Agent",
+    "ru": "Universal-Agent",
+    "zh-CN": "Universal-Agent"
+  },
+  "package": {
+    "sha256": "24e5ae1c7805bed0d1503d9e04b6d81acc12b51bdcad37aba4932efc03452f68",
+    "size": 1700,
+    "url": "agents/universal_agent/1.1.0/package.tar.gz"
+  },
+  "permissions": {
+    "executes_code": true,
+    "secrets": []
+  },
+  "platform": {
+    "max": null,
+    "min": "2.47.0"
+  },
+  "requires_tools": [
+    "memory_status",
+    "memory_read",
+    "memory_append",
+    "memory_search",
+    "memory_rotate"
+  ],
+  "schema": "sagaai.marketplace.entity/1",
+  "source_url": "https://github.com/TVD2100/sagaai-platform",
+  "tags": [
+    "general purpose",
+    "executor",
+    "delegation",
+    "subagent"
+  ],
+  "type": "agent",
+  "version": "1.1.0"
+}
