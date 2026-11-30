@@ -299,6 +299,44 @@
         "zh-CN": "SagaAI"
       },
       "description": {
+        "en": "Recognises text in images on this Mac with the system Vision framework: compiles a small Swift helper once, caches it, and returns the lines in reading order. Works fully offline on macOS; no model, API key or network call is involved.",
+        "ru": "Распознаёт текст на изображениях на этом Mac средствами системного фреймворка Vision: один раз компилирует небольшой Swift-хелпер, кэширует его и возвращает строки в порядке чтения. Работает полностью офлайн на macOS; модель, ключ API и сетевые вызовы не нужны.",
+        "zh-CN": "使用系统 Vision 框架在本机识别图片中的文字：一次性编译小型 Swift 辅助程序并缓存，按阅读顺序返回文本行。在 macOS 上完全离线运行，无需模型、API 密钥或网络调用。"
+      },
+      "icon": "🔍",
+      "id": "apple_vision_ocr",
+      "license": {
+        "acceptance_required": false,
+        "spdx": "PolyForm-Noncommercial-1.0.0"
+      },
+      "name": {
+        "en": "Apple Vision OCR",
+        "ru": "Распознавание текста Apple Vision",
+        "zh-CN": "Apple Vision 文字识别"
+      },
+      "path": "skills/apple_vision_ocr/1.0.0",
+      "platform": {
+        "max": null,
+        "min": "2.18.0"
+      },
+      "tags": [
+        "ocr",
+        "text recognition",
+        "apple vision",
+        "macos",
+        "offline",
+        "image"
+      ],
+      "type": "skill",
+      "version": "1.0.0"
+    },
+    {
+      "author": {
+        "en": "SagaAI",
+        "ru": "SagaAI",
+        "zh-CN": "SagaAI"
+      },
+      "description": {
         "en": "Renders multi-section PNG infographics from a JSON spec: KPI cards, metrics tables, rating bars, pros and cons, bullet lists, sources footer and images; automatic canvas height, text wrapping checks and PNG validation.",
         "ru": "Собирает многосекционные инфографики в PNG из JSON-описания: KPI-карточки, таблицы показателей, рейтинговые полосы, плюсы и минусы, списки, блок источников и изображения; автоматическая высота холста, проверка переносов текста и валидация PNG.",
         "zh-CN": "根据 JSON 规范生成多区块 PNG 信息图：KPI 卡片、指标表格、评分条形、优缺点、列表、来源与图片；自动画布高度、文本换行检查与 PNG 校验。"
@@ -404,5 +442,5 @@
     }
   ],
   "schema": "sagaai.marketplace.index/1",
-  "updated_at": "2026-11-20T07:30:22Z"
+  "updated_at": "2026-11-30T16:49:50Z"
 }

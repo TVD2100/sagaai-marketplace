@@ -1,0 +1,52 @@
+{
+  "author": {
+    "en": "SagaAI",
+    "ru": "SagaAI",
+    "zh-CN": "SagaAI"
+  },
+  "description": {
+    "en": "Recognises text in images on this Mac with the system Vision framework: compiles a small Swift helper once, caches it, and returns the lines in reading order. Works fully offline on macOS; no model, API key or network call is involved.",
+    "ru": "Распознаёт текст на изображениях на этом Mac средствами системного фреймворка Vision: один раз компилирует небольшой Swift-хелпер, кэширует его и возвращает строки в порядке чтения. Работает полностью офлайн на macOS; модель, ключ API и сетевые вызовы не нужны.",
+    "zh-CN": "使用系统 Vision 框架在本机识别图片中的文字：一次性编译小型 Swift 辅助程序并缓存，按阅读顺序返回文本行。在 macOS 上完全离线运行，无需模型、API 密钥或网络调用。"
+  },
+  "files": {
+    "SKILL.md": "79cc8cd83ae5f4d1f62ac01fb8723d68ab2873c54c913c91cdb06716918b477a",
+    "scripts/ocr.py": "815ed55add0ede89439e8a626cf7f65355c9a7ea670e829ac9eb8575c7cc9d77",
+    "scripts/ocr.swift": "6037d881e8789529b95edf449541e056d5e843aadcf0f8cf53b5f287b751c616"
+  },
+  "icon": "🔍",
+  "id": "apple_vision_ocr",
+  "license": {
+    "acceptance_required": false,
+    "spdx": "PolyForm-Noncommercial-1.0.0"
+  },
+  "name": {
+    "en": "Apple Vision OCR",
+    "ru": "Распознавание текста Apple Vision",
+    "zh-CN": "Apple Vision 文字识别"
+  },
+  "package": {
+    "sha256": "3d97b51cf5c051c0469dbe0f8a1c9752e58fdbba3326015b7bbc207a2b4442e3",
+    "size": 6782,
+    "url": "skills/apple_vision_ocr/1.0.0/package.tar.gz"
+  },
+  "permissions": {
+    "executes_code": true
+  },
+  "platform": {
+    "max": null,
+    "min": "2.18.0"
+  },
+  "requires_tools": [],
+  "schema": "sagaai.marketplace.entity/1",
+  "tags": [
+    "ocr",
+    "text recognition",
+    "apple vision",
+    "macos",
+    "offline",
+    "image"
+  ],
+  "type": "skill",
+  "version": "1.0.0"
+}
