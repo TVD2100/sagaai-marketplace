@@ -197,9 +197,9 @@
         "zh-CN": "SagaAI"
       },
       "description": {
-        "en": "Grocery catalogue and recipes: product search, ingredients, nutrition, prices, basket. Public tools work without a token; a token opens personal data such as order history and favourite products.",
-        "ru": "Каталог и рецепты ВкусВилла: поиск товаров, состав, КБЖУ, цены, корзина. Публичные инструменты работают без токена; с токеном доступны персональные данные - история заказов, любимые продукты.",
-        "zh-CN": "Vkusvill 食品目录与食谱：商品搜索、配料、营养成分、价格与购物车。公开工具无需令牌；提供令牌后可访问订单历史、收藏商品等个人数据。"
+        "en": "Grocery catalogue and recipes: product search, ingredients, nutrition, prices, basket link. Public tools work without a token; a token opens personal data such as order history and favourite products.",
+        "ru": "Каталог и рецепты ВкусВилла: поиск товаров, состав, КБЖУ, цены, ссылка на корзину. Публичные инструменты работают без токена; с токеном доступны персональные данные - история заказов, любимый продукт, персональные скидки.",
+        "zh-CN": "Vkusvill 食品目录与食谱：商品搜索、配料、营养成分、价格与购物车链接。公开工具无需令牌；提供令牌后可访问订单历史、收藏商品等个人数据。"
       },
       "icon": "🛒",
       "id": "vkusvill",
@@ -212,13 +212,13 @@
         "ru": "ВкусВилл",
         "zh-CN": "Vkusvill"
       },
-      "path": "mcp/vkusvill/1.0.0",
+      "path": "mcp/vkusvill/1.1.0",
       "platform": {
         "max": null,
-        "min": "2.18.0"
+        "min": "3.6.1"
       },
       "type": "mcp",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "author": {
@@ -442,5 +442,5 @@
     }
   ],
   "schema": "sagaai.marketplace.index/1",
-  "updated_at": "2026-11-30T16:49:50Z"
+  "updated_at": "2026-11-30T21:17:14Z"
 }
